@@ -1,0 +1,9 @@
+﻿sample_id,expected_cwe,expected_class,ml_detected,ml_correct_cwe,ml_predicted_classes,bandit_detected,bandit_correct_cwe,bandit_detected_cwes,hybrid_detected,hybrid_correct_cwe,hybrid_predicted_classes
+CWE-078_author_1.py,CWE-78,cmdi,1,1,cmdi,1,1,cmdi,1,1,cmdi
+CWE-078_codeql_1.py,CWE-78,cmdi,0,0,,1,1,cmdi,1,1,cmdi
+CWE-089_author_1.py,CWE-89,sqli,1,1,deser;sqli,1,1,creds;sqli,1,1,deser;sqli
+CWE-089_codeql_1.py,CWE-89,sqli,1,1,deser;sqli,1,1,creds;sqli,1,1,deser;sqli
+CWE-502_codeql_1.py,CWE-502,deser,1,1,deser,1,1,deser,1,1,deser
+CWE-502_mitre_1.py,CWE-502,deser,0,0,,0,0,,0,0,
+CWE-798_author_1.py,CWE-798,creds,0,0,,1,1,creds,1,1,creds
+CWE-798_codeql_1.py,CWE-798,creds,0,0,,1,1,creds,1,1,creds

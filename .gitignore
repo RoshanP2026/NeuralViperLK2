@@ -1,0 +1,68 @@
+﻿# Python environments
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Development backups
+*.bak
+*.backup
+
+# Local database temporary files
+results/neuralviper_scans.db-shm
+results/neuralviper_scans.db-wal
+
+# Build files
+dist/
+build/
+node_modules/
+*.log
+
+# Raw third-party datasets (licence review required)
+data/raw/
+
+# Original evidence archive
+evidence/
+
+# Generated audit files
+project_tree.txt
+project_structure.txt
+audit_files.txt
+audit_source.txt
+requirements_backup.txt
+
+# Historical duplicate test file
+tests/test_core_02122026.py
+
+# Private academic and development documents
+docs/data_plan.md
+docs/test_plan.md
+docs/dev_evidence_guide.md
+docs/handover_checklist.md
+docs/supervisor_meetings.md
+docs/weekly_log.md
+
+# Personal dissertation proposal
+
+# Development-only backups and diagnostic files
+src/vulndetect/data.py.df02_backup
+diag.py
+
+# Local intentionally vulnerable demonstration script
+demo.py
+
+# Local intentionally vulnerable demonstration script
+demo.py
+
+# Local scan history database
+results/neuralviper_scans.db

@@ -1,0 +1,11 @@
+﻿sample_id,expected_cwe,status,rationale
+CWE-078_author_1.py,CWE-78,include,User-controlled input reaches subprocess.call with shell=True
+CWE-078_codeql_1.py,CWE-78,include,Request-controlled input reaches os.system
+CWE-089_author_1.py,CWE-89,include,User-controlled username is interpolated into SQL query
+CWE-089_codeql_1.py,CWE-89,include,User-controlled username is interpolated into SQL query
+CWE-502_author_1.py,CWE-502,exclude,Uses pickle.dumps for serialization and does not deserialize data
+CWE-502_codeql_1.py,CWE-502,include,Uses pickle.loads on supplied data
+CWE-502_mitre_1.py,CWE-502,include,Decodes externally supplied token data and passes it to cPickle.loads
+CWE-502_sonar_1.py,CWE-502,qualified,Untrusted request data reaches yaml.load; verify PyYAML version and loader behaviour
+CWE-798_author_1.py,CWE-798,include,Database connection contains literal username and password
+CWE-798_codeql_1.py,CWE-798,include,Hard-coded password is used in authentication comparison

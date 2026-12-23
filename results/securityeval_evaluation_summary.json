@@ -1,0 +1,66 @@
+{
+    "evaluation_type": "Supplementary positive-only SecurityEval diagnostic",
+    "model_path": "results\\pilot_model.joblib",
+    "risk_threshold": 0.5,
+    "eligible_samples": 8,
+    "excluded_or_qualified_samples": 2,
+    "methods": {
+        "ML": {
+            "detected_samples": 4,
+            "missed_samples": 4,
+            "detection_count": "4/8",
+            "correct_cwe_samples": 4,
+            "incorrect_or_missing_cwe_samples": 4,
+            "correct_cwe_count": "4/8"
+        },
+        "Bandit": {
+            "detected_samples": 7,
+            "missed_samples": 1,
+            "detection_count": "7/8",
+            "correct_cwe_samples": 7,
+            "incorrect_or_missing_cwe_samples": 1,
+            "correct_cwe_count": "7/8"
+        },
+        "Hybrid": {
+            "detected_samples": 7,
+            "missed_samples": 1,
+            "detection_count": "7/8",
+            "correct_cwe_samples": 7,
+            "incorrect_or_missing_cwe_samples": 1,
+            "correct_cwe_count": "7/8"
+        }
+    },
+    "limitations": [
+        "This selected dataset contains confirmed positive examples only.",
+        "No safe control samples are included in this evaluation.",
+        "Do not interpret detection proportions as accuracy or precision.",
+        "CWE classification is assessed separately from vulnerability detection.",
+        "Results are supplementary diagnostics, not a generalisable benchmark."
+    ],
+    "class_breakdown": {
+        "CWE-502": {
+            "samples": 2,
+            "ML_detected": 1,
+            "Bandit_detected": 1,
+            "Hybrid_detected": 1
+        },
+        "CWE-78": {
+            "samples": 2,
+            "ML_detected": 1,
+            "Bandit_detected": 2,
+            "Hybrid_detected": 2
+        },
+        "CWE-798": {
+            "samples": 2,
+            "ML_detected": 0,
+            "Bandit_detected": 2,
+            "Hybrid_detected": 2
+        },
+        "CWE-89": {
+            "samples": 2,
+            "ML_detected": 2,
+            "Bandit_detected": 2,
+            "Hybrid_detected": 2
+        }
+    }
+}
